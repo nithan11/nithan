@@ -54,4 +54,4 @@ React | PHP | MySQL
 ## 📫 Connect With Me
 
 - GitHub: https://github.com/nithan11
-- LinkedIn: 
+- LinkedIn: https://www.linkedin.com/in/nithanrajukmar11
